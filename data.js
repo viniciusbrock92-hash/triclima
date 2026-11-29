@@ -1,43 +1,43 @@
 // Gerado automaticamente. Não edite à mão.
 window.TRI_DATA = {
- "geradoEm": "2026-11-29T03:43",
+ "geradoEm": "2026-11-29T11:43",
  "tpAtualizado": "28/11/2026 03:18",
  "tpTreinos": [],
  "tpDescanso": [
   "2026-11-29"
  ],
  "strava": {
-  "geradoEm": "2026-11-29T03:43",
+  "geradoEm": "2026-11-29T11:43",
   "periodo": [
    {
     "metrica": "horas",
-    "atual": 15.4,
-    "anterior": 25.9,
-    "variacao": -0.405
+    "atual": 16.5,
+    "anterior": 22.8,
+    "variacao": -0.276
    },
    {
     "metrica": "natacao_km",
     "atual": 6.8,
-    "anterior": 13.1,
-    "variacao": -0.481
+    "anterior": 11.3,
+    "variacao": -0.398
    },
    {
     "metrica": "ciclismo_km",
     "atual": 249.3,
-    "anterior": 382.7,
-    "variacao": -0.349
+    "anterior": 312.7,
+    "variacao": -0.203
    },
    {
     "metrica": "corrida_km",
     "atual": 57.5,
-    "anterior": 88.8,
-    "variacao": -0.352
+    "anterior": 83.1,
+    "variacao": -0.308
    },
    {
     "metrica": "esforco",
-    "atual": 601,
-    "anterior": 734,
-    "variacao": -0.181
+    "atual": 611,
+    "anterior": 665,
+    "variacao": -0.081
    }
   ],
   "semanas": [
@@ -134,17 +134,17 @@ window.TRI_DATA = {
     "natacao_h": 0.96,
     "ciclismo_h": 1.34,
     "corrida_h": 1.56,
-    "outros_h": 0,
-    "esforco": 164
+    "outros_h": 1.1,
+    "esforco": 174
    }
   ],
   "carga": [
    {
-    "ate": "2026-11-27",
-    "agudo": 280,
-    "cronico": 150,
-    "razao": 1.87,
-    "status": "alta, risco de lesão"
+    "ate": "2026-11-28",
+    "agudo": 174,
+    "cronico": 153,
+    "razao": 1.14,
+    "status": "na faixa ideal"
    }
   ],
   "ritmos": [
@@ -263,6 +263,17 @@ window.TRI_DATA = {
    }
   ],
   "recentes": [
+   {
+    "id": "21161989704",
+    "dia": "2026-11-28",
+    "modalidade": "Funcional",
+    "distancia": null,
+    "tempo_s": 3971,
+    "ritmo": null,
+    "esforco": 10,
+    "temp_c": null,
+    "vento_kmh": null
+   },
    {
     "id": "21147317284",
     "dia": "2026-11-27",
@@ -414,17 +425,6 @@ window.TRI_DATA = {
     "tempo_s": 1809,
     "ritmo": "5:25/km",
     "esforco": 30,
-    "temp_c": null,
-    "vento_kmh": null
-   },
-   {
-    "id": "20841523277",
-    "dia": "2026-11-02",
-    "modalidade": "Ciclismo",
-    "distancia": "65,7 km",
-    "tempo_s": 7092,
-    "ritmo": "33,4 km/h",
-    "esforco": 61,
     "temp_c": null,
     "vento_kmh": null
    }
@@ -672,6 +672,15 @@ window.TRI_DATA = {
     69,
     293,
     17
+   ],
+   [
+    "2026-11-28",
+    "HighIntensityIntervalTraining",
+    66,
+    0,
+    10,
+    null,
+    11
    ]
   ],
   "recordes": [
