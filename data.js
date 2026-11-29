@@ -1,24 +1,13 @@
 // Gerado automaticamente. Não edite à mão.
 window.TRI_DATA = {
- "geradoEm": "2026-11-28T11:43",
+ "geradoEm": "2026-11-29T03:43",
  "tpAtualizado": "28/11/2026 03:18",
- "tpTreinos": [
-  {
-   "id": "tp-20261128-1",
-   "dia": "2026-11-28",
-   "titulo": "10km contínuos",
-   "sp": "run",
-   "dur": 65,
-   "it": "leve",
-   "desc": "10 km contínuos em Z1–Z2 (6:12–6:52 /km). TSS não informado.",
-   "fonte": "TrainingPeaks"
-  }
- ],
+ "tpTreinos": [],
  "tpDescanso": [
   "2026-11-29"
  ],
  "strava": {
-  "geradoEm": "2026-11-28T11:43",
+  "geradoEm": "2026-11-29T03:43",
   "periodo": [
    {
     "metrica": "horas",
