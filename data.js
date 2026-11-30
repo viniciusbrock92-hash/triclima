@@ -1,13 +1,42 @@
 // Gerado automaticamente. Não edite à mão.
 window.TRI_DATA = {
- "geradoEm": "2026-11-29T11:43",
- "tpAtualizado": "28/11/2026 03:18",
- "tpTreinos": [],
- "tpDescanso": [
-  "2026-11-29"
+ "geradoEm": "2026-11-30T03:44",
+ "tpAtualizado": "30/11/2026 03:20",
+ "tpTreinos": [
+  {
+   "id": "tp-20261130-1",
+   "dia": "2026-11-30",
+   "titulo": "Natação piscina 25m (4x200 8x100m)",
+   "sp": "swim",
+   "dur": 40,
+   "it": "forte",
+   "desc": "2000 m: aquec. 500 m solto, 3x200 m moderado/forte (Z5b-5c) i=1', 6x100 m forte (Z5c) i=45\", desaq. 300 m leve. Duração estimada.",
+   "fonte": "TrainingPeaks"
+  },
+  {
+   "id": "tp-20261130-2",
+   "dia": "2026-11-30",
+   "titulo": "Aeróbio base - 40min",
+   "sp": "run",
+   "dur": 40,
+   "it": "leve",
+   "desc": "40' contínuo em Z2 (5:47–7:16/km) para resistência. TSS 45.6.",
+   "fonte": "TrainingPeaks"
+  },
+  {
+   "id": "tp-20261201-1",
+   "dia": "2026-12-01",
+   "titulo": "Base ciclismo 60min",
+   "sp": "bike",
+   "dur": 60,
+   "it": "leve",
+   "desc": "60 min de pedal base por PSE 1–5. TSS 40.",
+   "fonte": "TrainingPeaks"
+  }
  ],
+ "tpDescanso": [],
  "strava": {
-  "geradoEm": "2026-11-29T11:43",
+  "geradoEm": "2026-11-30T03:44",
   "periodo": [
    {
     "metrica": "horas",
