@@ -1,6 +1,6 @@
 // Gerado automaticamente. Não edite à mão.
 window.TRI_DATA = {
- "geradoEm": "2026-11-30T03:44",
+ "geradoEm": "2026-11-30T11:43",
  "tpAtualizado": "30/11/2026 03:20",
  "tpTreinos": [
   {
@@ -10,7 +10,7 @@ window.TRI_DATA = {
    "sp": "swim",
    "dur": 40,
    "it": "forte",
-   "desc": "2000 m: aquec. 500 m solto, 3x200 m moderado/forte (Z5b-5c) i=1', 6x100 m forte (Z5c) i=45\", desaq. 300 m leve. Duração estimada.",
+   "desc": "2000 m: aquecimento 500 m solto, 3x200 m moderado/forte (Z5) i=1', 6x100 m forte i=45\", desaquecer 300 m leve.",
    "fonte": "TrainingPeaks"
   },
   {
@@ -20,7 +20,7 @@ window.TRI_DATA = {
    "sp": "run",
    "dur": 40,
    "it": "leve",
-   "desc": "40' contínuo em Z2 (5:47–7:16/km) para resistência. TSS 45.6.",
+   "desc": "Corrida 40' em Z2 (5:47–7:16/km) para resistência aeróbia. TSS 45.6.",
    "fonte": "TrainingPeaks"
   },
   {
@@ -30,13 +30,13 @@ window.TRI_DATA = {
    "sp": "bike",
    "dur": 60,
    "it": "leve",
-   "desc": "60 min de pedal base por PSE 1–5. TSS 40.",
+   "desc": "Pedal base 60' a PSE 1–5 (leve a moderado). TSS 40.",
    "fonte": "TrainingPeaks"
   }
  ],
  "tpDescanso": [],
  "strava": {
-  "geradoEm": "2026-11-30T03:44",
+  "geradoEm": "2026-11-30T11:43",
   "periodo": [
    {
     "metrica": "horas",
