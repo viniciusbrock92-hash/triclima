@@ -1,28 +1,8 @@
 // Gerado automaticamente. Não edite à mão.
 window.TRI_DATA = {
- "geradoEm": "2026-11-30T11:43",
- "tpAtualizado": "30/11/2026 03:20",
+ "geradoEm": "2026-12-01T03:43",
+ "tpAtualizado": "01/12/2026 03:23",
  "tpTreinos": [
-  {
-   "id": "tp-20261130-1",
-   "dia": "2026-11-30",
-   "titulo": "Natação piscina 25m (4x200 8x100m)",
-   "sp": "swim",
-   "dur": 40,
-   "it": "forte",
-   "desc": "2000 m: aquecimento 500 m solto, 3x200 m moderado/forte (Z5) i=1', 6x100 m forte i=45\", desaquecer 300 m leve.",
-   "fonte": "TrainingPeaks"
-  },
-  {
-   "id": "tp-20261130-2",
-   "dia": "2026-11-30",
-   "titulo": "Aeróbio base - 40min",
-   "sp": "run",
-   "dur": 40,
-   "it": "leve",
-   "desc": "Corrida 40' em Z2 (5:47–7:16/km) para resistência aeróbia. TSS 45.6.",
-   "fonte": "TrainingPeaks"
-  },
   {
    "id": "tp-20261201-1",
    "dia": "2026-12-01",
@@ -32,11 +12,31 @@ window.TRI_DATA = {
    "it": "leve",
    "desc": "Pedal base 60' a PSE 1–5 (leve a moderado). TSS 40.",
    "fonte": "TrainingPeaks"
+  },
+  {
+   "id": "tp-20261202-1",
+   "dia": "2026-12-02",
+   "titulo": "Natação piscina 25m (intervalos)",
+   "sp": "swim",
+   "dur": 33,
+   "it": "forte",
+   "desc": "1650 m: aquecimento 200 m, 3 blocos de 5x50 m forte (Z3–Z4, 1:30–1:36/100m) intercalados com 200 m palmar, palmar+boia e nadadeira (Z3); desaquecer 100 m.",
+   "fonte": "TrainingPeaks"
+  },
+  {
+   "id": "tp-20261202-2",
+   "dia": "2026-12-02",
+   "titulo": "Intervalado - 3/3/3",
+   "sp": "run",
+   "dur": 46,
+   "it": "forte",
+   "desc": "Aquecimento 10' Z1; 3x800 m Z3 i=1', 3x400 m Z4–Z5 i=45\", 3x200 m Z5 i=30\"; desaquecer 5' Z1.",
+   "fonte": "TrainingPeaks"
   }
  ],
  "tpDescanso": [],
  "strava": {
-  "geradoEm": "2026-11-30T11:43",
+  "geradoEm": "2026-12-01T03:43",
   "periodo": [
    {
     "metrica": "horas",
@@ -250,13 +250,149 @@ window.TRI_DATA = {
     "ciclismo_kmh": 34.1
    }
   ],
-  "corridas_clima": [],
+  "corridas_clima": [
+   [
+    23.6,
+    293,
+    "2026-11-27"
+   ],
+   [
+    23.9,
+    381,
+    "2026-11-23"
+   ],
+   [
+    20.6,
+    312,
+    "2026-11-17"
+   ],
+   [
+    16.6,
+    390,
+    "2026-11-12"
+   ],
+   [
+    15,
+    383,
+    "2026-11-11"
+   ],
+   [
+    23.2,
+    325,
+    "2026-11-02"
+   ],
+   [
+    19.9,
+    324,
+    "2026-10-29"
+   ],
+   [
+    18.1,
+    306,
+    "2026-10-18"
+   ],
+   [
+    18.6,
+    343,
+    "2026-10-15"
+   ],
+   [
+    19.7,
+    324,
+    "2026-10-14"
+   ],
+   [
+    17.1,
+    354,
+    "2026-10-13"
+   ],
+   [
+    21.3,
+    301,
+    "2026-10-09"
+   ],
+   [
+    16.7,
+    306,
+    "2026-10-03"
+   ],
+   [
+    15.4,
+    347,
+    "2026-10-01"
+   ],
+   [
+    20.5,
+    338,
+    "2026-09-28"
+   ],
+   [
+    18,
+    318,
+    "2026-09-26"
+   ],
+   [
+    13.2,
+    278,
+    "2026-09-24"
+   ],
+   [
+    17.9,
+    326,
+    "2026-09-19"
+   ],
+   [
+    15.4,
+    257,
+    "2026-09-13"
+   ],
+   [
+    18.6,
+    278,
+    "2026-09-12"
+   ],
+   [
+    18.1,
+    291,
+    "2026-09-08"
+   ],
+   [
+    13.1,
+    302,
+    "2026-09-07"
+   ],
+   [
+    16.4,
+    328,
+    "2026-09-05"
+   ],
+   [
+    23.5,
+    370,
+    "2026-08-29"
+   ],
+   [
+    17.5,
+    323,
+    "2026-08-27"
+   ],
+   [
+    14.5,
+    299,
+    "2026-08-22"
+   ],
+   [
+    18.2,
+    334,
+    "2026-08-20"
+   ]
+  ],
   "efeito_calor": [
    {
-    "n": 0,
-    "seg_por_grau": null,
-    "a": null,
-    "b": null
+    "n": 27,
+    "seg_por_grau": 2.4,
+    "a": 278.8,
+    "b": 2.43
    }
   ],
   "prova": [
@@ -311,8 +447,8 @@ window.TRI_DATA = {
     "tempo_s": 3516,
     "ritmo": "4:53/km",
     "esforco": 69,
-    "temp_c": null,
-    "vento_kmh": null
+    "temp_c": 23.6,
+    "vento_kmh": 13
    },
    {
     "id": "21140628863",
@@ -322,8 +458,8 @@ window.TRI_DATA = {
     "tempo_s": 4837,
     "ritmo": "34,1 km/h",
     "esforco": 42,
-    "temp_c": null,
-    "vento_kmh": null
+    "temp_c": 17,
+    "vento_kmh": 7
    },
    {
     "id": "21125497932",
@@ -344,8 +480,8 @@ window.TRI_DATA = {
     "tempo_s": 2098,
     "ritmo": "6:21/km",
     "esforco": 21,
-    "temp_c": null,
-    "vento_kmh": null
+    "temp_c": 23.9,
+    "vento_kmh": 3
    },
    {
     "id": "21100765567",
@@ -366,8 +502,8 @@ window.TRI_DATA = {
     "tempo_s": 10645,
     "ritmo": "29 km/h",
     "esforco": 116,
-    "temp_c": null,
-    "vento_kmh": null
+    "temp_c": 27.4,
+    "vento_kmh": 17
    },
    {
     "id": "21040529775",
@@ -388,8 +524,8 @@ window.TRI_DATA = {
     "tempo_s": 2499,
     "ritmo": "5:12/km",
     "esforco": 51,
-    "temp_c": null,
-    "vento_kmh": null
+    "temp_c": 20.6,
+    "vento_kmh": 3
    },
    {
     "id": "21014838672",
@@ -410,8 +546,8 @@ window.TRI_DATA = {
     "tempo_s": 2509,
     "ritmo": "6:30/km",
     "esforco": 40,
-    "temp_c": null,
-    "vento_kmh": null
+    "temp_c": 16.6,
+    "vento_kmh": 3
    },
    {
     "id": "20943615216",
@@ -421,8 +557,8 @@ window.TRI_DATA = {
     "tempo_s": 1927,
     "ritmo": "6:23/km",
     "esforco": 6,
-    "temp_c": null,
-    "vento_kmh": null
+    "temp_c": 15,
+    "vento_kmh": 3
    },
    {
     "id": "20896066645",
@@ -454,8 +590,8 @@ window.TRI_DATA = {
     "tempo_s": 1809,
     "ritmo": "5:25/km",
     "esforco": 30,
-    "temp_c": null,
-    "vento_kmh": null
+    "temp_c": 23.2,
+    "vento_kmh": 10
    }
   ],
   "historico": [
