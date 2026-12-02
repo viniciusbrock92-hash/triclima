@@ -1,18 +1,8 @@
 // Gerado automaticamente. Não edite à mão.
 window.TRI_DATA = {
- "geradoEm": "2026-12-01T11:43",
- "tpAtualizado": "01/12/2026 03:23",
+ "geradoEm": "2026-12-02T03:44",
+ "tpAtualizado": "02/12/2026 03:19",
  "tpTreinos": [
-  {
-   "id": "tp-20261201-1",
-   "dia": "2026-12-01",
-   "titulo": "Base ciclismo 60min",
-   "sp": "bike",
-   "dur": 60,
-   "it": "leve",
-   "desc": "Pedal base 60' a PSE 1–5 (leve a moderado). TSS 40.",
-   "fonte": "TrainingPeaks"
-  },
   {
    "id": "tp-20261202-1",
    "dia": "2026-12-02",
@@ -20,7 +10,7 @@ window.TRI_DATA = {
    "sp": "swim",
    "dur": 33,
    "it": "forte",
-   "desc": "1650 m: aquecimento 200 m, 3 blocos de 5x50 m forte (Z3–Z4, 1:30–1:36/100m) intercalados com 200 m palmar, palmar+boia e nadadeira (Z3); desaquecer 100 m.",
+   "desc": "1650 m: aquec. 200 m; 3 blocos de 5x50 m forte (Z3–Z4) + 200 m técnico (palmar, palmar+boia, nadadeira); desaq. 100 m. Duração estimada.",
    "fonte": "TrainingPeaks"
   },
   {
@@ -30,13 +20,23 @@ window.TRI_DATA = {
    "sp": "run",
    "dur": 46,
    "it": "forte",
-   "desc": "Aquecimento 10' Z1; 3x800 m Z3 i=1', 3x400 m Z4–Z5 i=45\", 3x200 m Z5 i=30\"; desaquecer 5' Z1.",
+   "desc": "Aquec. 10 min Z1; 3x800 m Z3 (i=1'), 3x400 m Z4 (i=45\"), 3x200 m Z5 (i=30\"); desaq. 5 min Z1.",
+   "fonte": "TrainingPeaks"
+  },
+  {
+   "id": "tp-20261203-1",
+   "dia": "2026-12-03",
+   "titulo": "Base ciclismo 80min",
+   "sp": "bike",
+   "dur": 80,
+   "it": "leve",
+   "desc": "80 min contínuo, PSE 1–5. TSS 53,3.",
    "fonte": "TrainingPeaks"
   }
  ],
  "tpDescanso": [],
  "strava": {
-  "geradoEm": "2026-12-01T11:43",
+  "geradoEm": "2026-12-02T03:44",
   "periodo": [
    {
     "metrica": "horas",
