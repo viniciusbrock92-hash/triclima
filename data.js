@@ -1,28 +1,8 @@
 // Gerado automaticamente. Não edite à mão.
 window.TRI_DATA = {
- "geradoEm": "2026-12-02T11:43",
- "tpAtualizado": "02/12/2026 03:19",
+ "geradoEm": "2026-12-03T03:43",
+ "tpAtualizado": "03/12/2026 03:20",
  "tpTreinos": [
-  {
-   "id": "tp-20261202-1",
-   "dia": "2026-12-02",
-   "titulo": "Natação piscina 25m (intervalos)",
-   "sp": "swim",
-   "dur": 33,
-   "it": "forte",
-   "desc": "1650 m: aquec. 200 m; 3 blocos de 5x50 m forte (Z3–Z4) + 200 m técnico (palmar, palmar+boia, nadadeira); desaq. 100 m. Duração estimada.",
-   "fonte": "TrainingPeaks"
-  },
-  {
-   "id": "tp-20261202-2",
-   "dia": "2026-12-02",
-   "titulo": "Intervalado - 3/3/3",
-   "sp": "run",
-   "dur": 46,
-   "it": "forte",
-   "desc": "Aquec. 10 min Z1; 3x800 m Z3 (i=1'), 3x400 m Z4 (i=45\"), 3x200 m Z5 (i=30\"); desaq. 5 min Z1.",
-   "fonte": "TrainingPeaks"
-  },
   {
    "id": "tp-20261203-1",
    "dia": "2026-12-03",
@@ -30,13 +10,23 @@ window.TRI_DATA = {
    "sp": "bike",
    "dur": 80,
    "it": "leve",
-   "desc": "80 min contínuo, PSE 1–5. TSS 53,3.",
+   "desc": "Ciclismo de base, 80 min contínuos a PSE 1–5 · TSS 53",
+   "fonte": "TrainingPeaks"
+  },
+  {
+   "id": "tp-20261204-1",
+   "dia": "2026-12-04",
+   "titulo": "Open Water Swimming",
+   "sp": "swim",
+   "dur": 24,
+   "it": "leve",
+   "desc": "Natação em águas abertas, 1200 m (duração estimada)",
    "fonte": "TrainingPeaks"
   }
  ],
  "tpDescanso": [],
  "strava": {
-  "geradoEm": "2026-12-02T11:43",
+  "geradoEm": "2026-12-03T03:43",
   "periodo": [
    {
     "metrica": "horas",
