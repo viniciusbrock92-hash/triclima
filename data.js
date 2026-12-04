@@ -1,18 +1,8 @@
 // Gerado automaticamente. Não edite à mão.
 window.TRI_DATA = {
- "geradoEm": "2026-12-03T11:43",
- "tpAtualizado": "03/12/2026 03:20",
+ "geradoEm": "2026-12-04T03:43",
+ "tpAtualizado": "04/12/2026 03:19",
  "tpTreinos": [
-  {
-   "id": "tp-20261203-1",
-   "dia": "2026-12-03",
-   "titulo": "Base ciclismo 80min",
-   "sp": "bike",
-   "dur": 80,
-   "it": "leve",
-   "desc": "Ciclismo de base, 80 min contínuos a PSE 1–5 · TSS 53",
-   "fonte": "TrainingPeaks"
-  },
   {
    "id": "tp-20261204-1",
    "dia": "2026-12-04",
@@ -20,13 +10,15 @@ window.TRI_DATA = {
    "sp": "swim",
    "dur": 24,
    "it": "leve",
-   "desc": "Natação em águas abertas, 1200 m (duração estimada)",
+   "desc": "Natação em águas abertas, 1200 m (duração estimada a 2:00/100 m; sem TSS informado)",
    "fonte": "TrainingPeaks"
   }
  ],
- "tpDescanso": [],
+ "tpDescanso": [
+  "2026-12-05"
+ ],
  "strava": {
-  "geradoEm": "2026-12-03T11:43",
+  "geradoEm": "2026-12-04T03:43",
   "periodo": [
    {
     "metrica": "horas",
