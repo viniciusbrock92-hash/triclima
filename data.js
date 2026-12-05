@@ -1,24 +1,13 @@
 // Gerado automaticamente. Não edite à mão.
 window.TRI_DATA = {
- "geradoEm": "2026-12-04T11:43",
+ "geradoEm": "2026-12-05T03:43",
  "tpAtualizado": "04/12/2026 03:19",
- "tpTreinos": [
-  {
-   "id": "tp-20261204-1",
-   "dia": "2026-12-04",
-   "titulo": "Open Water Swimming",
-   "sp": "swim",
-   "dur": 24,
-   "it": "leve",
-   "desc": "Natação em águas abertas, 1200 m (duração estimada a 2:00/100 m; sem TSS informado)",
-   "fonte": "TrainingPeaks"
-  }
- ],
+ "tpTreinos": [],
  "tpDescanso": [
   "2026-12-05"
  ],
  "strava": {
-  "geradoEm": "2026-12-04T11:43",
+  "geradoEm": "2026-12-05T03:43",
   "periodo": [
    {
     "metrica": "horas",
