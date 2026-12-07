@@ -1,6 +1,6 @@
 // Gerado automaticamente. Não edite à mão.
 window.TRI_DATA = {
- "geradoEm": "2026-12-07T03:43",
+ "geradoEm": "2026-12-07T11:43",
  "tpAtualizado": "07/12/2026 03:20",
  "tpTreinos": [
   {
@@ -10,7 +10,7 @@ window.TRI_DATA = {
    "sp": "run",
    "dur": 40,
    "it": "leve",
-   "desc": "40 min em Z1 (7:16–8:28 /km), ~5,1 km",
+   "desc": "5,1 km · 40min em Z1 (07:16–08:28 min/km)",
    "fonte": "TrainingPeaks"
   }
  ],
@@ -18,7 +18,7 @@ window.TRI_DATA = {
   "2026-12-08"
  ],
  "strava": {
-  "geradoEm": "2026-12-07T03:43",
+  "geradoEm": "2026-12-07T11:43",
   "periodo": [
    {
     "metrica": "horas",
