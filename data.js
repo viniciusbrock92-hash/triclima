@@ -1,6 +1,6 @@
 // Gerado automaticamente. Não edite à mão.
 window.TRI_DATA = {
- "geradoEm": "2026-12-08T03:43",
+ "geradoEm": "2026-12-08T11:43",
  "tpAtualizado": "08/12/2026 03:22",
  "tpTreinos": [
   {
@@ -10,7 +10,7 @@ window.TRI_DATA = {
    "sp": "bike",
    "dur": 90,
    "it": "leve",
-   "desc": "1h30 em Z2 (190–226 W). TSS 88",
+   "desc": "1h30 em Z2 (190–226 W) · TSS 88",
    "fonte": "TrainingPeaks"
   },
   {
@@ -20,23 +20,23 @@ window.TRI_DATA = {
    "sp": "run",
    "dur": 45,
    "it": "leve",
-   "desc": "45' em Z2 (5:47–7:16/km), foco em resistência. TSS 52",
+   "desc": "45' em Z2 (5:47–7:16/km), foco em resistência · TSS 52",
    "fonte": "TrainingPeaks"
   },
   {
    "id": "tp-20261209-2",
    "dia": "2026-12-09",
-   "titulo": "Natação piscina 25 (Intervalos de intensidade)",
+   "titulo": "natação piscina 25 (Intervalos de intensidade)",
    "sp": "swim",
    "dur": 40,
    "it": "forte",
-   "desc": "2000 m: aquec. 400 m; 4x100 m forte, 10x50 m forte, 20x25 m forte; solto 200 m",
+   "desc": "2000 m: 400 leve + 4x100, 10x50 e 20x25 fortes + 200 solto",
    "fonte": "TrainingPeaks"
   }
  ],
  "tpDescanso": [],
  "strava": {
-  "geradoEm": "2026-12-08T03:43",
+  "geradoEm": "2026-12-08T11:43",
   "periodo": [
    {
     "metrica": "horas",
