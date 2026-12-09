@@ -1,6 +1,6 @@
 // Gerado automaticamente. Não edite à mão.
 window.TRI_DATA = {
- "geradoEm": "2026-12-09T03:43",
+ "geradoEm": "2026-12-09T11:43",
  "tpAtualizado": "09/12/2026 03:20",
  "tpTreinos": [
   {
@@ -10,7 +10,7 @@ window.TRI_DATA = {
    "sp": "run",
    "dur": 45,
    "it": "leve",
-   "desc": "45' em Z2 (5:47–7:16/km) para resistência aeróbia. TSS 51.5",
+   "desc": "45' contínuo em Z2 (5:47–7:16/km) para resistência aeróbia · TSS 51.5",
    "fonte": "TrainingPeaks"
   },
   {
@@ -20,7 +20,7 @@ window.TRI_DATA = {
    "sp": "swim",
    "dur": 40,
    "it": "forte",
-   "desc": "2000 m: 400 leve + 4x100 forte + 10x50 forte + 20x25 forte + 200 leve (Z4–Z5)",
+   "desc": "2000 m: 400 leve + 4x100 forte + 10x50 forte + 20x25 forte + 200 leve (duração estimada)",
    "fonte": "TrainingPeaks"
   },
   {
@@ -30,13 +30,13 @@ window.TRI_DATA = {
    "sp": "bike",
    "dur": 100,
    "it": "leve",
-   "desc": "1h40 em Z1–Z2 (122–209 W). TSS 61.4",
+   "desc": "1h40min Z1–Z2 (122–209 W) · TSS 61.4",
    "fonte": "TrainingPeaks"
   }
  ],
  "tpDescanso": [],
  "strava": {
-  "geradoEm": "2026-12-09T03:43",
+  "geradoEm": "2026-12-09T11:43",
   "periodo": [
    {
     "metrica": "horas",
