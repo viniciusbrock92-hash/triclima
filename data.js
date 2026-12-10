@@ -1,28 +1,8 @@
 // Gerado automaticamente. Não edite à mão.
 window.TRI_DATA = {
- "geradoEm": "2026-12-09T11:43",
- "tpAtualizado": "09/12/2026 03:20",
+ "geradoEm": "2026-12-10T03:43",
+ "tpAtualizado": "10/12/2026 03:22",
  "tpTreinos": [
-  {
-   "id": "tp-20261209-1",
-   "dia": "2026-12-09",
-   "titulo": "Aeróbio base - 45min",
-   "sp": "run",
-   "dur": 45,
-   "it": "leve",
-   "desc": "45' contínuo em Z2 (5:47–7:16/km) para resistência aeróbia · TSS 51.5",
-   "fonte": "TrainingPeaks"
-  },
-  {
-   "id": "tp-20261209-2",
-   "dia": "2026-12-09",
-   "titulo": "natação piscina 25 (Intervalos de intensidade)",
-   "sp": "swim",
-   "dur": 40,
-   "it": "forte",
-   "desc": "2000 m: 400 leve + 4x100 forte + 10x50 forte + 20x25 forte + 200 leve (duração estimada)",
-   "fonte": "TrainingPeaks"
-  },
   {
    "id": "tp-20261210-1",
    "dia": "2026-12-10",
@@ -32,23 +12,33 @@ window.TRI_DATA = {
    "it": "leve",
    "desc": "1h40min Z1–Z2 (122–209 W) · TSS 61.4",
    "fonte": "TrainingPeaks"
+  },
+  {
+   "id": "tp-20261211-1",
+   "dia": "2026-12-11",
+   "titulo": "Sexta ao mar",
+   "sp": "swim",
+   "dur": 30,
+   "it": "mod",
+   "desc": "1500 m no mar a 1:35–1:43/100m, Z2–Z4 (duração estimada)",
+   "fonte": "TrainingPeaks"
   }
  ],
  "tpDescanso": [],
  "strava": {
-  "geradoEm": "2026-12-09T11:43",
+  "geradoEm": "2026-12-10T03:43",
   "periodo": [
    {
     "metrica": "horas",
-    "atual": 14.2,
-    "anterior": 18.5,
-    "variacao": -0.232
+    "atual": 15,
+    "anterior": 17.1,
+    "variacao": -0.123
    },
    {
     "metrica": "natacao_km",
-    "atual": 6.7,
-    "anterior": 9.8,
-    "variacao": -0.316
+    "atual": 8.5,
+    "anterior": 8.4,
+    "variacao": 0.012
    },
    {
     "metrica": "ciclismo_km",
@@ -58,15 +48,15 @@ window.TRI_DATA = {
    },
    {
     "metrica": "corrida_km",
-    "atual": 44.7,
-    "anterior": 73.4,
-    "variacao": -0.391
+    "atual": 48.3,
+    "anterior": 71.4,
+    "variacao": -0.324
    },
    {
     "metrica": "esforco",
-    "atual": 523,
-    "anterior": 568,
-    "variacao": -0.079
+    "atual": 597,
+    "anterior": 525,
+    "variacao": 0.137
    }
   ],
   "semanas": [
@@ -160,20 +150,20 @@ window.TRI_DATA = {
    },
    {
     "semana": "2026-12-07",
-    "natacao_h": 0.55,
+    "natacao_h": 1.13,
     "ciclismo_h": 1.5,
-    "corrida_h": 0.75,
+    "corrida_h": 1.5,
     "outros_h": 0,
-    "esforco": 103
+    "esforco": 183
    }
   ],
   "carga": [
    {
-    "ate": "2026-12-08",
-    "agudo": 103,
-    "cronico": 131,
-    "razao": 0.79,
-    "status": "abaixo do ideal"
+    "ate": "2026-12-09",
+    "agudo": 183,
+    "cronico": 149,
+    "razao": 1.23,
+    "status": "na faixa ideal"
    }
   ],
   "ritmos": [
@@ -245,8 +235,8 @@ window.TRI_DATA = {
    },
    {
     "semana": "2026-12-07",
-    "corrida_s_km": 352,
-    "natacao_s_100m": 137,
+    "corrida_s_km": 330,
+    "natacao_s_100m": 128,
     "ciclismo_kmh": null
    }
   ],
@@ -380,19 +370,14 @@ window.TRI_DATA = {
     14.5,
     299,
     "2026-08-22"
-   ],
-   [
-    18.2,
-    334,
-    "2026-08-20"
    ]
   ],
   "efeito_calor": [
    {
-    "n": 27,
+    "n": 26,
     "seg_por_grau": 2.4,
-    "a": 278.8,
-    "b": 2.43
+    "a": 278.3,
+    "b": 2.44
    }
   ],
   "prova": [
@@ -428,6 +413,28 @@ window.TRI_DATA = {
    }
   ],
   "recentes": [
+   {
+    "id": "21291257745",
+    "dia": "2026-12-09",
+    "modalidade": "Natação",
+    "distancia": "1725 m",
+    "tempo_s": 2073,
+    "ritmo": "2:00/100 m",
+    "esforco": 18,
+    "temp_c": null,
+    "vento_kmh": null
+   },
+   {
+    "id": "21287481374",
+    "dia": "2026-12-09",
+    "modalidade": "Corrida",
+    "distancia": "8,7 km",
+    "tempo_s": 2710,
+    "ritmo": "5:11/km",
+    "esforco": 62,
+    "temp_c": null,
+    "vento_kmh": null
+   },
    {
     "id": "21274932025",
     "dia": "2026-12-08",
@@ -570,40 +577,9 @@ window.TRI_DATA = {
     "esforco": 51,
     "temp_c": 20.6,
     "vento_kmh": 3
-   },
-   {
-    "id": "21014838672",
-    "dia": "2026-11-16",
-    "modalidade": "Natação",
-    "distancia": "750 m",
-    "tempo_s": 1019,
-    "ritmo": "2:16/100 m",
-    "esforco": 7,
-    "temp_c": null,
-    "vento_kmh": null
-   },
-   {
-    "id": "20957186393",
-    "dia": "2026-11-12",
-    "modalidade": "Corrida",
-    "distancia": "6,4 km",
-    "tempo_s": 2509,
-    "ritmo": "6:30/km",
-    "esforco": 40,
-    "temp_c": 16.6,
-    "vento_kmh": 3
    }
   ],
   "historico": [
-   [
-    "2026-10-27",
-    "Run",
-    50,
-    8.7,
-    25,
-    348,
-    11
-   ],
    [
     "2026-10-28",
     "VirtualRide",
@@ -819,6 +795,24 @@ window.TRI_DATA = {
     52,
     null,
     11
+   ],
+   [
+    "2026-12-09",
+    "Run",
+    45,
+    8.7,
+    62,
+    311,
+    12
+   ],
+   [
+    "2026-12-09",
+    "Swim",
+    35,
+    1725,
+    18,
+    120,
+    19
    ]
   ],
   "recordes": [
