@@ -1,6 +1,6 @@
 // Gerado automaticamente. Não edite à mão.
 window.TRI_DATA = {
- "geradoEm": "2026-12-10T03:43",
+ "geradoEm": "2026-12-10T11:43",
  "tpAtualizado": "10/12/2026 03:22",
  "tpTreinos": [
   {
@@ -10,7 +10,7 @@ window.TRI_DATA = {
    "sp": "bike",
    "dur": 100,
    "it": "leve",
-   "desc": "1h40min Z1–Z2 (122–209 W) · TSS 61.4",
+   "desc": "1h40 em Z1–Z2 (122–209 W). TSS 61,4.",
    "fonte": "TrainingPeaks"
   },
   {
@@ -20,13 +20,13 @@ window.TRI_DATA = {
    "sp": "swim",
    "dur": 30,
    "it": "mod",
-   "desc": "1500 m no mar a 1:35–1:43/100m, Z2–Z4 (duração estimada)",
+   "desc": "1500 m no mar a 1:35–1:43/100m (Z2–Z4). Duração estimada.",
    "fonte": "TrainingPeaks"
   }
  ],
  "tpDescanso": [],
  "strava": {
-  "geradoEm": "2026-12-10T03:43",
+  "geradoEm": "2026-12-10T11:43",
   "periodo": [
    {
     "metrica": "horas",
