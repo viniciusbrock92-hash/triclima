@@ -1,18 +1,8 @@
 // Gerado automaticamente. Não edite à mão.
 window.TRI_DATA = {
- "geradoEm": "2026-12-10T11:43",
- "tpAtualizado": "10/12/2026 03:22",
+ "geradoEm": "2026-12-11T03:43",
+ "tpAtualizado": "11/12/2026 03:19",
  "tpTreinos": [
-  {
-   "id": "tp-20261210-1",
-   "dia": "2026-12-10",
-   "titulo": "Base ciclismo - 100min - W",
-   "sp": "bike",
-   "dur": 100,
-   "it": "leve",
-   "desc": "1h40 em Z1–Z2 (122–209 W). TSS 61,4.",
-   "fonte": "TrainingPeaks"
-  },
   {
    "id": "tp-20261211-1",
    "dia": "2026-12-11",
@@ -22,11 +12,21 @@ window.TRI_DATA = {
    "it": "mod",
    "desc": "1500 m no mar a 1:35–1:43/100m (Z2–Z4). Duração estimada.",
    "fonte": "TrainingPeaks"
+  },
+  {
+   "id": "tp-20261212-1",
+   "dia": "2026-12-12",
+   "titulo": "10km contínuos",
+   "sp": "run",
+   "dur": 65,
+   "it": "leve",
+   "desc": "10 km contínuos em Z1–Z2 (6:12–6:52/km). Duração estimada.",
+   "fonte": "TrainingPeaks"
   }
  ],
  "tpDescanso": [],
  "strava": {
-  "geradoEm": "2026-12-10T11:43",
+  "geradoEm": "2026-12-11T03:43",
   "periodo": [
    {
     "metrica": "horas",
