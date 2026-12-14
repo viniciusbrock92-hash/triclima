@@ -1,6 +1,6 @@
 // Gerado automaticamente. Não edite à mão.
 window.TRI_DATA = {
- "geradoEm": "2026-12-14T03:43",
+ "geradoEm": "2026-12-14T11:43",
  "tpAtualizado": "14/12/2026 03:20",
  "tpTreinos": [
   {
@@ -10,7 +10,7 @@ window.TRI_DATA = {
    "sp": "run",
    "dur": 40,
    "it": "leve",
-   "desc": "6 km, 40min em Z1 (7:16–8:28 /km)",
+   "desc": "40 min em Z1 (7:16–8:28 /km), ~6 km",
    "fonte": "TrainingPeaks"
   },
   {
@@ -20,7 +20,7 @@ window.TRI_DATA = {
    "sp": "bike",
    "dur": 100,
    "it": "leve",
-   "desc": "1h40 em Z1–Z2 (122–209 W) · TSS 61.8",
+   "desc": "1h40 Z1–Z2 (122–209 W) · TSS 61.8",
    "fonte": "TrainingPeaks"
   },
   {
@@ -30,13 +30,13 @@ window.TRI_DATA = {
    "sp": "swim",
    "dur": 28,
    "it": "mod",
-   "desc": "1400 m: aquec. 200m, 4x100m técnica, 2x300m Z3 com palmar/pullbuoy (1:36–1:42 /100m), desaq. 200m",
+   "desc": "1400 m: 200 solto, 4×100 técnica, 2×300 Z3 (pullbuoy/palmar), 200 solto",
    "fonte": "TrainingPeaks"
   }
  ],
  "tpDescanso": [],
  "strava": {
-  "geradoEm": "2026-12-14T03:43",
+  "geradoEm": "2026-12-14T11:43",
   "periodo": [
    {
     "metrica": "horas",
