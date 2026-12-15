@@ -1,18 +1,8 @@
 // Gerado automaticamente. Não edite à mão.
 window.TRI_DATA = {
- "geradoEm": "2026-12-14T11:43",
- "tpAtualizado": "14/12/2026 03:20",
+ "geradoEm": "2026-12-15T03:43",
+ "tpAtualizado": "15/12/2026 03:21",
  "tpTreinos": [
-  {
-   "id": "tp-20261214-1",
-   "dia": "2026-12-14",
-   "titulo": "Corrida leve 40min",
-   "sp": "run",
-   "dur": 40,
-   "it": "leve",
-   "desc": "40 min em Z1 (7:16–8:28 /km), ~6 km",
-   "fonte": "TrainingPeaks"
-  },
   {
    "id": "tp-20261215-1",
    "dia": "2026-12-15",
@@ -32,52 +22,54 @@ window.TRI_DATA = {
    "it": "mod",
    "desc": "1400 m: 200 solto, 4×100 técnica, 2×300 Z3 (pullbuoy/palmar), 200 solto",
    "fonte": "TrainingPeaks"
+  },
+  {
+   "id": "tp-20261216-1",
+   "dia": "2026-12-16",
+   "titulo": "Aeróbio base - 45min",
+   "sp": "run",
+   "dur": 45,
+   "it": "leve",
+   "desc": "45 min em Z2 (5:47–7:16 /km), resistência aeróbia · TSS 51.5",
+   "fonte": "TrainingPeaks"
   }
  ],
  "tpDescanso": [],
  "strava": {
-  "geradoEm": "2026-12-14T11:43",
+  "geradoEm": "2026-12-15T03:43",
   "periodo": [
    {
     "metrica": "horas",
-    "atual": 17.1,
-    "anterior": 17,
-    "variacao": 0.006
+    "atual": 17.3,
+    "anterior": 11.9,
+    "variacao": 0.454
    },
    {
     "metrica": "natacao_km",
-    "atual": 8.5,
-    "anterior": 8.4,
-    "variacao": 0.012
+    "atual": 9.4,
+    "anterior": 5.8,
+    "variacao": 0.621
    },
    {
     "metrica": "ciclismo_km",
     "atual": 234.6,
-    "anterior": 264.8,
-    "variacao": -0.114
+    "anterior": 174.6,
+    "variacao": 0.344
    },
    {
     "metrica": "corrida_km",
     "atual": 52,
-    "anterior": 69.9,
-    "variacao": -0.256
+    "anterior": 48.8,
+    "variacao": 0.066
    },
    {
     "metrica": "esforco",
-    "atual": 685,
-    "anterior": 553,
-    "variacao": 0.239
+    "atual": 688,
+    "anterior": 400,
+    "variacao": 0.72
    }
   ],
   "semanas": [
-   {
-    "semana": "2026-09-21",
-    "natacao_h": 1.6,
-    "ciclismo_h": 6.15,
-    "corrida_h": 2.91,
-    "outros_h": 0,
-    "esforco": 270
-   },
    {
     "semana": "2026-09-28",
     "natacao_h": 1.36,
@@ -165,24 +157,26 @@ window.TRI_DATA = {
     "corrida_h": 2.49,
     "outros_h": 0,
     "esforco": 311
+   },
+   {
+    "semana": "2026-12-14",
+    "natacao_h": 0.53,
+    "ciclismo_h": 0,
+    "corrida_h": 0,
+    "outros_h": 0,
+    "esforco": 10
    }
   ],
   "carga": [
    {
-    "ate": "2026-12-12",
-    "agudo": 311,
-    "cronico": 171,
-    "razao": 1.82,
+    "ate": "2026-12-14",
+    "agudo": 270,
+    "cronico": 172,
+    "razao": 1.57,
     "status": "alta, risco de lesão"
    }
   ],
   "ritmos": [
-   {
-    "semana": "2026-09-21",
-    "corrida_s_km": 321,
-    "natacao_s_100m": 122,
-    "ciclismo_kmh": 32.5
-   },
    {
     "semana": "2026-09-28",
     "corrida_s_km": 352,
@@ -248,6 +242,12 @@ window.TRI_DATA = {
     "corrida_s_km": 338,
     "natacao_s_100m": 128,
     "ciclismo_kmh": 32.1
+   },
+   {
+    "semana": "2026-12-14",
+    "corrida_s_km": null,
+    "natacao_s_100m": 112,
+    "ciclismo_kmh": null
    }
   ],
   "corridas_clima": [
@@ -429,6 +429,17 @@ window.TRI_DATA = {
   ],
   "recentes": [
    {
+    "id": "21347675202",
+    "dia": "2026-12-14",
+    "modalidade": "Natação",
+    "distancia": "1700 m",
+    "tempo_s": 1898,
+    "ritmo": "1:52/100 m",
+    "esforco": 10,
+    "temp_c": null,
+    "vento_kmh": null
+   },
+   {
     "id": "21320540843",
     "dia": "2026-12-12",
     "modalidade": "Corrida",
@@ -581,29 +592,9 @@ window.TRI_DATA = {
     "esforco": 17,
     "temp_c": null,
     "vento_kmh": null
-   },
-   {
-    "id": "21081205209",
-    "dia": "2026-11-21",
-    "modalidade": "Ciclismo",
-    "distancia": "85,7 km",
-    "tempo_s": 10645,
-    "ritmo": "29 km/h",
-    "esforco": 116,
-    "temp_c": 27.4,
-    "vento_kmh": 17
    }
   ],
   "historico": [
-   [
-    "2026-11-01",
-    "Ride",
-    98,
-    52,
-    20,
-    null,
-    6
-   ],
    [
     "2026-11-02",
     "Ride",
@@ -819,6 +810,15 @@ window.TRI_DATA = {
     54,
     350,
     8
+   ],
+   [
+    "2026-12-14",
+    "Swim",
+    32,
+    1700,
+    10,
+    112,
+    19
    ]
   ],
   "recordes": [
