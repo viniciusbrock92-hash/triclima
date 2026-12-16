@@ -1,28 +1,8 @@
 // Gerado automaticamente. Não edite à mão.
 window.TRI_DATA = {
- "geradoEm": "2026-12-15T11:43",
- "tpAtualizado": "15/12/2026 03:21",
+ "geradoEm": "2026-12-16T03:43",
+ "tpAtualizado": "16/12/2026 03:27",
  "tpTreinos": [
-  {
-   "id": "tp-20261215-1",
-   "dia": "2026-12-15",
-   "titulo": "Base ciclismo - 100min - W",
-   "sp": "bike",
-   "dur": 100,
-   "it": "leve",
-   "desc": "1h40min Z1–Z2 (122–209 W). TSS 61.8",
-   "fonte": "TrainingPeaks"
-  },
-  {
-   "id": "tp-20261215-2",
-   "dia": "2026-12-15",
-   "titulo": "Natação piscina 25m (técnica entrada e saída)",
-   "sp": "swim",
-   "dur": 28,
-   "it": "mod",
-   "desc": "1400 m: aquec. 200 m, 4×100 m técnica, 300 m palmar + 300 m palmar e pullbuoy em Z3, desaq. 200 m",
-   "fonte": "TrainingPeaks"
-  },
   {
    "id": "tp-20261216-1",
    "dia": "2026-12-16",
@@ -30,13 +10,33 @@ window.TRI_DATA = {
    "sp": "run",
    "dur": 45,
    "it": "leve",
-   "desc": "45' Z2 (5:47–7:16 /km) para resistência. TSS 51.5",
+   "desc": "Corrida contínua de 45' em Z2 (05:47–07:16 min/km) para resistência aeróbia. TSS 51.5",
+   "fonte": "TrainingPeaks"
+  },
+  {
+   "id": "tp-20261217-1",
+   "dia": "2026-12-17",
+   "titulo": "Big gear 10x 3/2 - W",
+   "sp": "bike",
+   "dur": 100,
+   "it": "forte",
+   "desc": "Aquec. 30' leve; 10x 3' marcha pesada/rotação baixa a 248–272 W (Z4) com 2' girando; desaquec. 20' leve",
+   "fonte": "TrainingPeaks"
+  },
+  {
+   "id": "tp-20261217-2",
+   "dia": "2026-12-17",
+   "titulo": "Natação piscina 25m (técnica puxada)",
+   "sp": "swim",
+   "dur": 30,
+   "it": "mod",
+   "desc": "1500 m: aquec. 200 m; técnica 4x100 (mão fechada, palmar, boia); 7x100 moderado (Z3, 1:36–1:42/100m) i=30s; 200 m solto",
    "fonte": "TrainingPeaks"
   }
  ],
  "tpDescanso": [],
  "strava": {
-  "geradoEm": "2026-12-15T11:43",
+  "geradoEm": "2026-12-16T03:43",
   "periodo": [
    {
     "metrica": "horas",
@@ -53,8 +53,8 @@ window.TRI_DATA = {
    {
     "metrica": "ciclismo_km",
     "atual": 234.6,
-    "anterior": 174.6,
-    "variacao": 0.344
+    "anterior": 174.7,
+    "variacao": 0.343
    },
    {
     "metrica": "corrida_km",
@@ -203,7 +203,7 @@ window.TRI_DATA = {
    },
    {
     "semana": "2026-10-26",
-    "corrida_s_km": 337,
+    "corrida_s_km": 336,
     "natacao_s_100m": 105,
     "ciclismo_kmh": 32
    },
@@ -227,7 +227,7 @@ window.TRI_DATA = {
    },
    {
     "semana": "2026-11-23",
-    "corrida_s_km": 321,
+    "corrida_s_km": 320,
     "natacao_s_100m": 112,
     "ciclismo_kmh": 34.1
    },
