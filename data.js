@@ -1,28 +1,8 @@
 // Gerado automaticamente. Não edite à mão.
 window.TRI_DATA = {
- "geradoEm": "2026-12-17T11:43",
- "tpAtualizado": "17/12/2026 03:27",
+ "geradoEm": "2026-12-18T03:43",
+ "tpAtualizado": "18/12/2026 03:23",
  "tpTreinos": [
-  {
-   "id": "tp-20261217-1",
-   "dia": "2026-12-17",
-   "titulo": "Big gear 10x 3/2 - W",
-   "sp": "bike",
-   "dur": 100,
-   "it": "forte",
-   "desc": "Aquecimento 30min leve; 10x 3min big gear (marcha pesada, rotação baixa, 248-272 W Z4) / 2min girando; desaquecimento 20min leve.",
-   "fonte": "TrainingPeaks"
-  },
-  {
-   "id": "tp-20261217-2",
-   "dia": "2026-12-17",
-   "titulo": "Natação piscina 25m (técnica puxada)",
-   "sp": "swim",
-   "dur": 30,
-   "it": "mod",
-   "desc": "1500 m: aquecimento 200m; técnica 4x100m (mão fechada, uma mão, palmar, palmar+boia); 7x 100m moderado (1:36-1:42/100m, Z3) i=30s; 200m solto.",
-   "fonte": "TrainingPeaks"
-  },
   {
    "id": "tp-20261218-1",
    "dia": "2026-12-18",
@@ -30,7 +10,7 @@ window.TRI_DATA = {
    "sp": "swim",
    "dur": 30,
    "it": "forte",
-   "desc": "1500 m no mar a 1:18-1:26/100m (Z5b-Z5c).",
+   "desc": "1500 m no mar a 1:18–1:26/100m (Z5b–Z5c)",
    "fonte": "TrainingPeaks"
   },
   {
@@ -40,13 +20,23 @@ window.TRI_DATA = {
    "sp": "bike",
    "dur": 90,
    "it": "leve",
-   "desc": "1h30min z2 (190-226 W). TSS 88.1.",
+   "desc": "1h30 em Z2 (190–226 W) · TSS 88.1",
+   "fonte": "TrainingPeaks"
+  },
+  {
+   "id": "tp-20261219-1",
+   "dia": "2026-12-19",
+   "titulo": "10km contínuos",
+   "sp": "run",
+   "dur": 65,
+   "it": "leve",
+   "desc": "10 km em Z1–Z2 a 6:12–6:52/km",
    "fonte": "TrainingPeaks"
   }
  ],
  "tpDescanso": [],
  "strava": {
-  "geradoEm": "2026-12-17T11:43",
+  "geradoEm": "2026-12-18T03:43",
   "periodo": [
    {
     "metrica": "horas",
