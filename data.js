@@ -1,28 +1,8 @@
 // Gerado automaticamente. Não edite à mão.
 window.TRI_DATA = {
- "geradoEm": "2026-12-18T11:43",
- "tpAtualizado": "18/12/2026 03:23",
+ "geradoEm": "2026-12-19T03:43",
+ "tpAtualizado": "19/12/2026 03:22",
  "tpTreinos": [
-  {
-   "id": "tp-20261218-1",
-   "dia": "2026-12-18",
-   "titulo": "Sexta ao mar",
-   "sp": "swim",
-   "dur": 30,
-   "it": "forte",
-   "desc": "1500 m no mar a 1:18–1:26/100m (Z5b–Z5c)",
-   "fonte": "TrainingPeaks"
-  },
-  {
-   "id": "tp-20261218-2",
-   "dia": "2026-12-18",
-   "titulo": "Base ciclismo - 90min - W",
-   "sp": "bike",
-   "dur": 90,
-   "it": "leve",
-   "desc": "1h30 em Z2 (190–226 W) · TSS 88.1",
-   "fonte": "TrainingPeaks"
-  },
   {
    "id": "tp-20261219-1",
    "dia": "2026-12-19",
@@ -32,11 +12,21 @@ window.TRI_DATA = {
    "it": "leve",
    "desc": "10 km em Z1–Z2 a 6:12–6:52/km",
    "fonte": "TrainingPeaks"
+  },
+  {
+   "id": "tp-20261220-1",
+   "dia": "2026-12-20",
+   "titulo": "Rodagem 2:00h",
+   "sp": "bike",
+   "dur": 120,
+   "it": "leve",
+   "desc": "Rodagem 2h em ritmo tranquilo a moderado · TSS 120",
+   "fonte": "TrainingPeaks"
   }
  ],
  "tpDescanso": [],
  "strava": {
-  "geradoEm": "2026-12-18T11:43",
+  "geradoEm": "2026-12-19T03:43",
   "periodo": [
    {
     "metrica": "horas",
