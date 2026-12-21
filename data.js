@@ -1,24 +1,42 @@
 // Gerado automaticamente. Não edite à mão.
 window.TRI_DATA = {
- "geradoEm": "2026-12-20T11:42",
- "tpAtualizado": "20/12/2026 03:22",
+ "geradoEm": "2026-12-21T03:43",
+ "tpAtualizado": "21/12/2026 03:24",
  "tpTreinos": [
   {
-   "id": "tp-20261220-1",
-   "dia": "2026-12-20",
-   "titulo": "Rodagem 2:00h",
-   "sp": "bike",
-   "dur": 120,
+   "id": "tp-20261221-1",
+   "dia": "2026-12-21",
+   "titulo": "Corrida leve 45min",
+   "sp": "run",
+   "dur": 45,
    "it": "leve",
-   "desc": "Rodagem 2h em ritmo tranquilo a moderado · TSS 120",
+   "desc": "45min Z1 (7:16–8:28/km), ~5,8 km",
+   "fonte": "TrainingPeaks"
+  },
+  {
+   "id": "tp-20261221-2",
+   "dia": "2026-12-21",
+   "titulo": "Natação piscina 25m (foco respiração)",
+   "sp": "swim",
+   "dur": 39,
+   "it": "mod",
+   "desc": "Aquec. 200m; respiração 6x100m (2x1 a 7x1) i=40s; 2x200m Z3 i=1:00; solto 200m",
+   "fonte": "TrainingPeaks"
+  },
+  {
+   "id": "tp-20261222-1",
+   "dia": "2026-12-22",
+   "titulo": "Base ciclismo - 100min - W",
+   "sp": "bike",
+   "dur": 100,
+   "it": "leve",
+   "desc": "1h40 Z1–Z2 (122–209 W) · TSS 61.8",
    "fonte": "TrainingPeaks"
   }
  ],
- "tpDescanso": [
-  "2026-12-21"
- ],
+ "tpDescanso": [],
  "strava": {
-  "geradoEm": "2026-12-20T11:42",
+  "geradoEm": "2026-12-21T03:43",
   "periodo": [
    {
     "metrica": "horas",
