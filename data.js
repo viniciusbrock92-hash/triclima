@@ -1,6 +1,6 @@
 // Gerado automaticamente. Não edite à mão.
 window.TRI_DATA = {
- "geradoEm": "2026-12-23T03:43",
+ "geradoEm": "2026-12-23T11:43",
  "tpAtualizado": "23/12/2026 03:23",
  "tpTreinos": [
   {
@@ -10,7 +10,7 @@ window.TRI_DATA = {
    "sp": "run",
    "dur": 60,
    "it": "leve",
-   "desc": "Corrida fácil 1h em Z2 (5:47–7:16 min/km), conversando. TSS 69.1",
+   "desc": "Corrida 1h em Z2, fácil e conversando (05:47–07:16/km). TSS 69,1.",
    "fonte": "TrainingPeaks"
   },
   {
@@ -20,7 +20,7 @@ window.TRI_DATA = {
    "sp": "swim",
    "dur": 40,
    "it": "forte",
-   "desc": "2000 m: 500 solto, 3x200 moderado/forte (1:18–1:26/100m), 6x100 forte (1:09–1:11/100m), 300 leve. Duração estimada",
+   "desc": "2000 m: aquec. 500 m solto, 3x200 m moderado/forte, 6x100 m forte (Z5c), desaq. 300 m. Duração estimada.",
    "fonte": "TrainingPeaks"
   },
   {
@@ -30,13 +30,13 @@ window.TRI_DATA = {
    "sp": "bike",
    "dur": 100,
    "it": "forte",
-   "desc": "30min aquecimento; 6x 3min forte (231–258 W)/2min leve; 3x 5min forte (204–245 W)/5min leve; 10min solto. TSS 78.4",
+   "desc": "Aquec. 30 min; 6x 3 min forte (231–258 W) / 2 min leve; 3x 5 min forte (204–245 W) / 5 min leve; desaq. 10 min. TSS 78,4.",
    "fonte": "TrainingPeaks"
   }
  ],
  "tpDescanso": [],
  "strava": {
-  "geradoEm": "2026-12-23T03:43",
+  "geradoEm": "2026-12-23T11:43",
   "periodo": [
    {
     "metrica": "horas",
