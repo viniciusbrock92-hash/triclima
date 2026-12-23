@@ -1,18 +1,8 @@
 // Gerado automaticamente. Não edite à mão.
 window.TRI_DATA = {
- "geradoEm": "2026-12-22T11:43",
- "tpAtualizado": "22/12/2026 03:24",
+ "geradoEm": "2026-12-23T03:43",
+ "tpAtualizado": "23/12/2026 03:23",
  "tpTreinos": [
-  {
-   "id": "tp-20261222-1",
-   "dia": "2026-12-22",
-   "titulo": "Base ciclismo - 100min - W",
-   "sp": "bike",
-   "dur": 100,
-   "it": "leve",
-   "desc": "1h40min Z1–Z2 a 122–209 W. TSS 61.8",
-   "fonte": "TrainingPeaks"
-  },
   {
    "id": "tp-20261223-1",
    "dia": "2026-12-23",
@@ -20,7 +10,7 @@ window.TRI_DATA = {
    "sp": "run",
    "dur": 60,
    "it": "leve",
-   "desc": "Corrida fácil 1h Z2 (5:47–7:16 min/km), ritmo de conversa. TSS 69.1",
+   "desc": "Corrida fácil 1h em Z2 (5:47–7:16 min/km), conversando. TSS 69.1",
    "fonte": "TrainingPeaks"
   },
   {
@@ -30,13 +20,23 @@ window.TRI_DATA = {
    "sp": "swim",
    "dur": 40,
    "it": "forte",
-   "desc": "2000 m: 500 m solto, 3x200 m forte (i=1min), 6x100 m forte (i=45s), 300 m leve",
+   "desc": "2000 m: 500 solto, 3x200 moderado/forte (1:18–1:26/100m), 6x100 forte (1:09–1:11/100m), 300 leve. Duração estimada",
+   "fonte": "TrainingPeaks"
+  },
+  {
+   "id": "tp-20261224-1",
+   "dia": "2026-12-24",
+   "titulo": "Ciclismo intervalado forte (W)",
+   "sp": "bike",
+   "dur": 100,
+   "it": "forte",
+   "desc": "30min aquecimento; 6x 3min forte (231–258 W)/2min leve; 3x 5min forte (204–245 W)/5min leve; 10min solto. TSS 78.4",
    "fonte": "TrainingPeaks"
   }
  ],
  "tpDescanso": [],
  "strava": {
-  "geradoEm": "2026-12-22T11:43",
+  "geradoEm": "2026-12-23T03:43",
   "periodo": [
    {
     "metrica": "horas",
