@@ -1,28 +1,8 @@
 // Gerado automaticamente. Não edite à mão.
 window.TRI_DATA = {
- "geradoEm": "2026-12-23T11:43",
- "tpAtualizado": "23/12/2026 03:23",
+ "geradoEm": "2026-12-24T03:43",
+ "tpAtualizado": "24/12/2026 03:22",
  "tpTreinos": [
-  {
-   "id": "tp-20261223-1",
-   "dia": "2026-12-23",
-   "titulo": "Base Aeróbio - 1 h",
-   "sp": "run",
-   "dur": 60,
-   "it": "leve",
-   "desc": "Corrida 1h em Z2, fácil e conversando (05:47–07:16/km). TSS 69,1.",
-   "fonte": "TrainingPeaks"
-  },
-  {
-   "id": "tp-20261223-2",
-   "dia": "2026-12-23",
-   "titulo": "Natação piscina 25m (4x200 8x100m)",
-   "sp": "swim",
-   "dur": 40,
-   "it": "forte",
-   "desc": "2000 m: aquec. 500 m solto, 3x200 m moderado/forte, 6x100 m forte (Z5c), desaq. 300 m. Duração estimada.",
-   "fonte": "TrainingPeaks"
-  },
   {
    "id": "tp-20261224-1",
    "dia": "2026-12-24",
@@ -30,13 +10,23 @@ window.TRI_DATA = {
    "sp": "bike",
    "dur": 100,
    "it": "forte",
-   "desc": "Aquec. 30 min; 6x 3 min forte (231–258 W) / 2 min leve; 3x 5 min forte (204–245 W) / 5 min leve; desaq. 10 min. TSS 78,4.",
+   "desc": "Aquecimento 30min Z1; 6x 3min forte (231-258 W) / 2min leve; 3x 5min forte (204-245 W) / 5min leve; desaquecimento 10min. TSS 78,4",
+   "fonte": "TrainingPeaks"
+  },
+  {
+   "id": "tp-20261225-1",
+   "dia": "2026-12-25",
+   "titulo": "Natação",
+   "sp": "swim",
+   "dur": 30,
+   "it": "leve",
+   "desc": "1500 m contínuos em Z2 (1:43-1:55/100m). Duração estimada pela distância. Nota do treinador: Feliz Natal!",
    "fonte": "TrainingPeaks"
   }
  ],
  "tpDescanso": [],
  "strava": {
-  "geradoEm": "2026-12-23T11:43",
+  "geradoEm": "2026-12-24T03:43",
   "periodo": [
    {
     "metrica": "horas",
