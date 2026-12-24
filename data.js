@@ -1,6 +1,6 @@
 // Gerado automaticamente. Não edite à mão.
 window.TRI_DATA = {
- "geradoEm": "2026-12-24T03:43",
+ "geradoEm": "2026-12-24T11:43",
  "tpAtualizado": "24/12/2026 03:22",
  "tpTreinos": [
   {
@@ -10,7 +10,7 @@ window.TRI_DATA = {
    "sp": "bike",
    "dur": 100,
    "it": "forte",
-   "desc": "Aquecimento 30min Z1; 6x 3min forte (231-258 W) / 2min leve; 3x 5min forte (204-245 W) / 5min leve; desaquecimento 10min. TSS 78,4",
+   "desc": "Aquec. 30min; 6x 3min forte (231-258 W)/2min leve; 3x 5min forte (204-245 W)/5min leve; desaq. 10min solto. TSS 78.4",
    "fonte": "TrainingPeaks"
   },
   {
@@ -20,13 +20,13 @@ window.TRI_DATA = {
    "sp": "swim",
    "dur": 30,
    "it": "leve",
-   "desc": "1500 m contínuos em Z2 (1:43-1:55/100m). Duração estimada pela distância. Nota do treinador: Feliz Natal!",
+   "desc": "1500 m contínuos em Z2 (1:43-1:55/100m)",
    "fonte": "TrainingPeaks"
   }
  ],
  "tpDescanso": [],
  "strava": {
-  "geradoEm": "2026-12-24T03:43",
+  "geradoEm": "2026-12-24T11:43",
   "periodo": [
    {
     "metrica": "horas",
