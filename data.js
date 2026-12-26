@@ -1,18 +1,8 @@
 // Gerado automaticamente. Não edite à mão.
 window.TRI_DATA = {
- "geradoEm": "2026-12-25T11:43",
- "tpAtualizado": "25/12/2026 03:20",
+ "geradoEm": "2026-12-26T03:43",
+ "tpAtualizado": "26/12/2026 03:20",
  "tpTreinos": [
-  {
-   "id": "tp-20261225-1",
-   "dia": "2026-12-25",
-   "titulo": "Natação",
-   "sp": "swim",
-   "dur": 30,
-   "it": "leve",
-   "desc": "1500 m contínuos a 1:43–1:55/100 m (Z2). Sem TSS informado.",
-   "fonte": "TrainingPeaks"
-  },
   {
    "id": "tp-20261226-1",
    "dia": "2026-12-26",
@@ -22,11 +12,21 @@ window.TRI_DATA = {
    "it": "leve",
    "desc": "Atividade livre, diferente do habitual (trilha, ciclismo ou outra à escolha). Duração estimada; sem TSS.",
    "fonte": "TrainingPeaks"
+  },
+  {
+   "id": "tp-20261227-1",
+   "dia": "2026-12-27",
+   "titulo": "Rodagem 2:00h - W",
+   "sp": "bike",
+   "dur": 120,
+   "it": "mod",
+   "desc": "Rodagem 2h ritmo tranquilo a moderado: 120 min a 190–226 W (Z2–Z3). TSS 117.6.",
+   "fonte": "TrainingPeaks"
   }
  ],
  "tpDescanso": [],
  "strava": {
-  "geradoEm": "2026-12-25T11:43",
+  "geradoEm": "2026-12-26T03:43",
   "periodo": [
    {
     "metrica": "horas",
