@@ -1,18 +1,8 @@
 // Gerado automaticamente. Não edite à mão.
 window.TRI_DATA = {
- "geradoEm": "2026-12-26T11:43",
- "tpAtualizado": "26/12/2026 03:20",
+ "geradoEm": "2026-12-27T03:43",
+ "tpAtualizado": "27/12/2026 03:21",
  "tpTreinos": [
-  {
-   "id": "tp-20261226-1",
-   "dia": "2026-12-26",
-   "titulo": "TREINO LIVRE",
-   "sp": "bike",
-   "dur": 60,
-   "it": "leve",
-   "desc": "Atividade livre, diferente do habitual (trilha, ciclismo ou outra à escolha). Duração estimada; sem TSS.",
-   "fonte": "TrainingPeaks"
-  },
   {
    "id": "tp-20261227-1",
    "dia": "2026-12-27",
@@ -24,9 +14,11 @@ window.TRI_DATA = {
    "fonte": "TrainingPeaks"
   }
  ],
- "tpDescanso": [],
+ "tpDescanso": [
+  "2026-12-28"
+ ],
  "strava": {
-  "geradoEm": "2026-12-26T11:43",
+  "geradoEm": "2026-12-27T03:43",
   "periodo": [
    {
     "metrica": "horas",
