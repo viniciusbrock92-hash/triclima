@@ -1,24 +1,14 @@
 // Gerado automaticamente. Não edite à mão.
 window.TRI_DATA = {
- "geradoEm": "2026-12-27T11:43",
- "tpAtualizado": "27/12/2026 03:21",
- "tpTreinos": [
-  {
-   "id": "tp-20261227-1",
-   "dia": "2026-12-27",
-   "titulo": "Rodagem 2:00h - W",
-   "sp": "bike",
-   "dur": 120,
-   "it": "mod",
-   "desc": "Rodagem 2h ritmo tranquilo a moderado, 120 min @ 190-226 W (Z2-Z3). TSS 117.6",
-   "fonte": "TrainingPeaks"
-  }
- ],
+ "geradoEm": "2026-12-28T03:43",
+ "tpAtualizado": "28/12/2026 03:21",
+ "tpTreinos": [],
  "tpDescanso": [
-  "2026-12-28"
+  "2026-12-28",
+  "2026-12-29"
  ],
  "strava": {
-  "geradoEm": "2026-12-27T11:43",
+  "geradoEm": "2026-12-28T03:43",
   "periodo": [
    {
     "metrica": "horas",
