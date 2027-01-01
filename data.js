@@ -1,14 +1,14 @@
 // Gerado automaticamente. Não edite à mão.
 window.TRI_DATA = {
- "geradoEm": "2026-12-31T11:43",
- "tpAtualizado": "31/12/2026 03:23",
+ "geradoEm": "2027-01-01T03:43",
+ "tpAtualizado": "01/01/2027 03:23",
  "tpTreinos": [],
  "tpDescanso": [
-  "2026-12-31",
-  "2027-01-01"
+  "2027-01-01",
+  "2027-01-02"
  ],
  "strava": {
-  "geradoEm": "2026-12-31T11:43",
+  "geradoEm": "2027-01-01T03:43",
   "periodo": [
    {
     "metrica": "horas",
